@@ -8,6 +8,7 @@
   <meta name="description" content="The portfolio of Katerina Fakhoury, actor and theatre-maker from Athens, based in London. Large stage photographs on black, with a pale section about the artist.">
   <meta name="theme-color" content="#010104">
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/parallax.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -21,8 +22,8 @@
 
   <main id="main">
     <section class="open">
-      <img src="images/katerina-hero-1600.webp" srcset="images/katerina-hero-800.webp 800w, images/katerina-hero-1600.webp 1600w, images/katerina-hero-2400.webp 2400w" sizes="100vw" width="1600" height="1068" alt="Katerina Fakhoury as Cathy in The Anarchist, in a dark blue shirt, glancing aside against black" fetchpriority="high">
-      <div>
+      <div class="frame first"><img src="images/katerina-hero-1600.webp" srcset="images/katerina-hero-800.webp 800w, images/katerina-hero-1600.webp 1600w, images/katerina-hero-2400.webp 2400w" sizes="100vw" width="1600" height="1068" alt="Katerina Fakhoury as Cathy in The Anarchist, in a dark blue shirt, glancing aside against black" fetchpriority="high"></div>
+      <div class="intro">
         <h1>Katerina Fakhoury</h1>
         <p class="lead">Actor and theatre-maker from Athens, based in London.</p>
       </div>
@@ -32,7 +33,7 @@
       <ul class="work">
         <li>
           <a href="the-anarchist.html">
-          <img src="images/anarchist-shoulder-1600.webp" srcset="images/anarchist-shoulder-800.webp 800w, images/anarchist-shoulder-1600.webp 1600w, images/anarchist-shoulder-2400.webp 2400w" sizes="90vw" width="1600" height="1068" alt="Ann stands behind Cathy with a hand on her shoulder, both lit in cold blue light" loading="lazy">
+          <div class="frame"><img src="images/anarchist-shoulder-1600.webp" srcset="images/anarchist-shoulder-800.webp 800w, images/anarchist-shoulder-1600.webp 1600w, images/anarchist-shoulder-2400.webp 2400w" sizes="90vw" width="1600" height="1068" alt="Ann stands behind Cathy with a hand on her shoulder, both lit in cold blue light" loading="lazy"></div>
           <div class="text">
             <h2>The Anarchist</h2>
             <p>David Mamet. Katerina as Cathy. Directed and produced with Olga Kapagioridou.<br><span class="quiet">Athens and Thessaloniki, 2022–2023</span></p>
@@ -40,28 +41,28 @@
           </a>
         </li>
         <li class="left">
-          <img src="images/twelfth-night-viola-1600.webp" srcset="images/twelfth-night-viola-800.webp 800w, images/twelfth-night-viola-1600.webp 1600w, images/twelfth-night-viola-2400.webp 2400w" sizes="(max-width:760px) 90vw, 67vw" width="1600" height="1067" alt="Katerina Fakhoury as Viola, seated in a waistcoat and white shirt, with three figures in shadow behind" loading="lazy">
+          <div class="frame"><img src="images/twelfth-night-viola-1600.webp" srcset="images/twelfth-night-viola-800.webp 800w, images/twelfth-night-viola-1600.webp 1600w, images/twelfth-night-viola-2400.webp 2400w" sizes="(max-width:760px) 90vw, 67vw" width="1600" height="1067" alt="Katerina Fakhoury as Viola, seated in a waistcoat and white shirt, with three figures in shadow behind" loading="lazy"></div>
           <div class="text">
             <h2>Twelfth Night</h2>
             <p>William Shakespeare. Katerina as Viola.<br><span class="quiet">Horos Theatre, Athens, 2024</span></p>
           </div>
         </li>
         <li class="right">
-          <img src="images/the-reporter-1600.webp" srcset="images/the-reporter-800.webp 800w, images/the-reporter-1600.webp 1600w, images/the-reporter-1918.webp 1918w" sizes="(max-width:760px) 90vw, 67vw" width="1600" height="899" alt="A figure in a long dark red coat walks past an overgrown, ruined stone house under heavy cloud" loading="lazy">
+          <div class="frame"><img src="images/the-reporter-1600.webp" srcset="images/the-reporter-800.webp 800w, images/the-reporter-1600.webp 1600w, images/the-reporter-1918.webp 1918w" sizes="(max-width:760px) 90vw, 67vw" width="1600" height="899" alt="A figure in a long dark red coat walks past an overgrown, ruined stone house under heavy cloud" loading="lazy"></div>
           <div class="text">
             <h2>The Reporter</h2>
             <p>A short film made with Olga Kapagioridou.<br><span class="quiet">In post-production</span></p>
           </div>
         </li>
         <li class="small left">
-          <img src="images/life-journey-1328.webp" width="1328" height="867" alt="Two performers in black suits on a dark stage, one with an arm raised to her forehead" loading="lazy">
+          <div class="frame"><img src="images/life-journey-1328.webp" width="1328" height="867" alt="Two performers in black suits on a dark stage, one with an arm raised to her forehead" loading="lazy"></div>
           <div class="text">
             <h2>A Life Journey</h2>
             <p>A ten-minute comedy after Homer’s Odyssey, written and performed with Olga Kapagioridou. One of eight finalist duos.<br><span class="quiet">Ithaca Theatre Festival, 2024</span></p>
           </div>
         </li>
         <li class="small right narrow">
-          <img src="images/learned-ladies-martine-613.webp" width="613" height="753" alt="Katerina Fakhoury in a yellow apron in a kitchen, a wooden pestle raised, mouth open in alarm" loading="lazy">
+          <div class="frame"><img src="images/learned-ladies-martine-613.webp" width="613" height="753" alt="Katerina Fakhoury in a yellow apron in a kitchen, a wooden pestle raised, mouth open in alarm" loading="lazy"></div>
           <div class="text">
             <h2>The Learned Ladies</h2>
             <p>Molière. Katerina as Philaminte and Martine.<br><span class="quiet">Athens and Chania, 2020</span></p>
@@ -71,7 +72,7 @@
     </section>
 
     <section class="about pale">
-      <img src="images/katerina-portrait-1400.webp" srcset="images/katerina-portrait-700.webp 700w, images/katerina-portrait-1400.webp 1400w" sizes="(max-width:760px) 100vw, 46vw" width="1400" height="1900" alt="Katerina Fakhoury in a dark blue shirt, hands in pockets, against a pale concrete wall" loading="lazy">
+      <div class="frame"><img src="images/katerina-portrait-1400.webp" srcset="images/katerina-portrait-700.webp 700w, images/katerina-portrait-1400.webp 1400w" sizes="(max-width:760px) 100vw, 46vw" width="1400" height="1900" alt="Katerina Fakhoury in a dark blue shirt, hands in pockets, against a pale concrete wall" loading="lazy"></div>
       <div class="text">
         <h2>“For me, art is an act of elimination: stripping away the masks and pretences to reveal our most sincere human essence.”</h2>
         <p><a class="lead" href="about.html">About Katerina</a></p>
